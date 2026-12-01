@@ -24,8 +24,20 @@ export const technologies = [
     icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/3840px-React-icon.svg.png',
   },
   {
+    name: 'Next.js',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
+  },
+  {
     name: 'React Router',
     icon: 'https://www.svgrepo.com/show/354262/react-router.svg',
+  },
+  {
+    name: 'Expo',
+    icon: 'https://images.icon-icons.com/2389/PNG/512/expo_logo_icon_145293.png',
+  },
+  {
+    name: 'Tailwind CSS',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
   },
   {
     name: 'Bootstrap',
@@ -35,33 +47,9 @@ export const technologies = [
     name: "Mantine UI",
     icon: "",
   }, */
-  {
-    name: 'Expo',
-    icon: 'https://images.icon-icons.com/2389/PNG/512/expo_logo_icon_145293.png',
-  },
 
   // ========================================================
-  // ECOISTEMA ENTERPRISE (JAVA)
-  // ========================================================
-  {
-    name: 'Java',
-    icon: 'https://cdn.freebiesupply.com/logos/large/2x/java-14-logo-png-transparent.png',
-  },
-  {
-    name: 'Spring Boot',
-    icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Spring_Boot.svg/1280px-Spring_Boot.svg.png',
-  },
-  {
-    name: 'MySQL',
-    icon: 'https://cdn.freebiesupply.com/logos/large/2x/mysql-6-logo-png-transparent.png',
-  },
-  /*   {
-    name: "Maven",
-    icon: "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/maven-5fyvzusc6iaxzlgex1ehyh.png/maven-ofzm78ztaq0doqa3ro37lt.png?_a=DATAiZAAZAA0",
-  }, */
-
-  // ========================================================
-  // BACKEND JAVASCRIPT & COSTRUTTI FULL-STACK
+  // BACKEND JAVASCRIPT
   // ========================================================
   {
     name: 'Node.js',
@@ -75,14 +63,43 @@ export const technologies = [
     name: 'GraphQL',
     icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/1280px-GraphQL_Logo.svg.png',
   },
-  {
-    name: 'MongoDB',
-    icon: 'https://cdn.worldvectorlogo.com/logos/mongodb-icon-1-1.svg',
-  },
   { name: 'JWT', icon: 'https://cdn.worldvectorlogo.com/logos/jwt-3.svg' },
   {
     name: 'Socket.io',
     icon: 'https://upload.wikimedia.org/wikipedia/commons/9/96/Socket-io.svg',
+  },
+
+  // ========================================================
+  // JAVA
+  // ========================================================
+  {
+    name: 'Java',
+    icon: 'https://cdn.freebiesupply.com/logos/large/2x/java-14-logo-png-transparent.png',
+  },
+  {
+    name: 'Spring Boot',
+    icon: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Spring_Boot.svg/1280px-Spring_Boot.svg.png',
+  },
+  /*   {
+    name: "Maven",
+    icon: "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/maven-5fyvzusc6iaxzlgex1ehyh.png/maven-ofzm78ztaq0doqa3ro37lt.png?_a=DATAiZAAZAA0",
+  }, */
+
+  // ========================================================
+  // DATABASE
+  // ========================================================
+
+  {
+    name: 'MySQL',
+    icon: 'https://cdn.freebiesupply.com/logos/large/2x/mysql-6-logo-png-transparent.png',
+  },
+  {
+    name: 'PostgreSQL',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg',
+  },
+  {
+    name: 'MongoDB',
+    icon: 'https://cdn.worldvectorlogo.com/logos/mongodb-icon-1-1.svg',
   },
 
   // ========================================================
@@ -95,6 +112,18 @@ export const technologies = [
   {
     name: 'Github',
     icon: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/github-white-icon.png',
+  },
+  {
+    name: 'GitHub Actions',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg',
+  },
+  {
+    name: 'Playwright',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg',
+  },
+  {
+    name: 'Vercel',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg',
   },
   {
     name: 'Npm',

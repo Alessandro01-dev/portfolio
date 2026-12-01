@@ -201,7 +201,7 @@ export const translations = {
       text1:
         'Ich bin darauf spezialisiert, komplexe Anforderungen in sichere und effiziente digitale Produkte zu verwandeln. Ich verbinde fundierte Kenntnisse des Java / Spring Boot-Ökosystems und des MERN-Stacks (MongoDB, Express, React, Node.js) mit fortgeschrittenen Kompetenzen in Systemverwaltung, Docker-Containerisierung und DevOps / CI/CD-Praktiken.',
       text2:
-        'Ich habe eine echte Leidenschaft für die Erkundung dieser sich ständig weiterentwickelnden Technologien. Ich bleibe neugierig, indem ich neue Frameworks, Bibliotheken und Sprachen teste, und suche ständig dopo effizienteren Tools und saubereren Architekturmustern, um die Gesamtqualität und Sicherheit meiner Arbeit zu optimieren.',
+        'Ich habe eine echte Leidenschaft für die Erkundung dieser sich ständig weiterentwickelnden Technologien. Ich bleibe neugierig, indem ich neue Frameworks, Bibliotheken und Sprachen teste, und suche ständig nach effizienteren Tools und saubereren Architekturmustern, um die Gesamtqualität und Sicherheit meiner Arbeit zu optimieren.',
       downloadLabel: 'Lebenslauf herunterladen',
       cvEnBtn: 'Englische Version',
       cvItBtn: 'Italienische Version',
@@ -211,7 +211,7 @@ export const translations = {
       webDev: {
         title: 'Full Stack Development',
         description:
-          'Entwicklung moderner, skalierbarer End-to-End-Webanwendungen durch die Integration von Enterprise- und Monorepo-Architekturen, che Business-Logik und Benutzeroberflächen nahtlos verbinden.',
+          'Entwicklung moderner, skalierbarer End-to-End-Webanwendungen durch die Integration von Enterprise- und Monorepo-Architekturen, die Business-Logik und Benutzeroberflächen nahtlos verbinden.',
       },
       frontend: {
         title: 'Frontend-Strategie',
@@ -238,13 +238,13 @@ export const translations = {
         {
           title: 'Talkmate',
           description:
-            'Talkmate ist eine moderne Webplattform, die Sprachschüler und Tutoren weltweit verbindet. Durch die Integration von Google Maps-APIs können Nutzer Muttersprachler oder andere Nutzer für einen Sprachaustausch in ihrer Nähe oder in bestimmten Städten finden ed diese auf einer interaktiven Karte visualisieren.',
+            'Talkmate ist eine moderne Webplattform, die Sprachschüler und Tutoren weltweit verbindet. Durch die Integration von Google Maps-APIs können Nutzer Muttersprachler oder andere Nutzer für einen Sprachaustausch in ihrer Nähe oder in bestimmten Städten finden und diese auf einer interaktiven Karte visualisieren.',
           progressMessage: '',
         },
         {
           title: 'Thread Blog',
           description:
-            'Eine moderne Publishing-Plattform für nahtloses Storytelling. Sie verfügt über einen Rich-Text-Editor, Inhaltskategorisierung und eine interaktive Community, in der Nutzer Artikel teilen und über Kommentare interagieren können. Die Anwendung konzentriert sich auf saubere Typografie und optimierte Leseerlebnisse, einschließlich der Anzeige della Lesezeit.',
+            'Eine moderne Publishing-Plattform für nahtloses Storytelling. Sie verfügt über einen Rich-Text-Editor, Inhaltskategorisierung und eine interaktive Community, in der Nutzer Artikel teilen und über Kommentare interagieren können. Die Anwendung konzentriert sich auf saubere Typografie und optimierte Leseerlebnisse, einschließlich der Anzeige der Lesezeit.',
           progressMessage: '',
         },
       ],
