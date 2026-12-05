@@ -60,7 +60,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            'A modern publishing platform designed for seamless storytelling. It features a rich-text editor, content categorization, and an interactive community where users can share articles and engage through comments. The application focuses on clean typography and optimized reading experiences, including reading time information.',
+            'A publishing platform built as a single full-stack Next.js application with TypeScript and MongoDB. Users can sign up, publish articles with a rich-text editor and cover images uploaded securely to Cloudinary, and discuss them through rated comments. Articles are rendered on the server with Server Components, and an end-to-end Playwright suite covers the main flows.',
           progressMessage: '',
         },
       ],
@@ -152,7 +152,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            "Una moderna piattaforma di publishing progettata per lo storytelling. Dispone di un editor rich-text, categorizzazione dei contenuti e una community interattiva dove gli utenti possono condividere articoli e interagire tramite commenti. L'applicazione si focalizza su una tipografia pulita e un'esperienza di lettura ottimizzata, con indicazione dei tempi di lettura.",
+            "Una piattaforma di publishing costruita come un'unica applicazione full stack in Next.js, con TypeScript e MongoDB. Gli utenti possono registrarsi, pubblicare articoli con un editor rich-text e immagini di copertina caricate in modo sicuro su Cloudinary, e discuterne tramite commenti con valutazione. Gli articoli sono renderizzati sul server con i Server Components e una suite Playwright end-to-end copre i flussi principali.",
           progressMessage: '',
         },
       ],
@@ -244,7 +244,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            'Eine moderne Publishing-Plattform für nahtloses Storytelling. Sie verfügt über einen Rich-Text-Editor, Inhaltskategorisierung und eine interaktive Community, in der Nutzer Artikel teilen und über Kommentare interagieren können. Die Anwendung konzentriert sich auf saubere Typografie und optimierte Leseerlebnisse, einschließlich der Anzeige der Lesezeit.',
+            'Eine Publishing-Plattform als einzelne Full-Stack-Anwendung mit Next.js, TypeScript und MongoDB. Nutzer können sich registrieren, Artikel mit einem Rich-Text-Editor und sicher bei Cloudinary hochgeladenen Titelbildern veröffentlichen und über bewertete Kommentare diskutieren. Die Artikel werden serverseitig mit Server Components gerendert, und eine Playwright-End-to-End-Suite deckt die wichtigsten Abläufe ab.',
           progressMessage: '',
         },
       ],

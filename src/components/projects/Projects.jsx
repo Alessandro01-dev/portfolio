@@ -1,43 +1,60 @@
-import { Container, Row, Col, Badge, Button } from 'react-bootstrap';
+import { Container, Row, Col, Badge, Button } from 'react-bootstrap'
 import talkmate from '../../assets/talkmate1.png'
 import ecommerce from '../../assets/ecommerce2.png'
 import blog from '../../assets/threadblog.png'
 import classes from './Projects.module.css'
-import ExternalLinkIcon from '../../assets/ExternalLinkIcon';
-import { useLanguage } from '../../contexts/LanguageContext';
+import ExternalLinkIcon from '../../assets/ExternalLinkIcon'
+import { useLanguage } from '../../contexts/LanguageContext'
 
 const Projects = () => {
   const { content } = useLanguage()
 
   const technicalData = [
     {
-      tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Stripe"],
+      tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Stripe'],
       image: ecommerce,
-      github: "https://github.com/Alessandro01-dev/e-commerce",
-      demo: "https://e-commerce-one-eta-33.vercel.app",
+      github: 'https://github.com/Alessandro01-dev/e-commerce',
+      demo: 'https://e-commerce-one-eta-33.vercel.app',
     },
     {
-      tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Socket.io", "Google Maps API"],
+      tech: [
+        'React',
+        'Node.js',
+        'Express',
+        'MongoDB',
+        'JWT',
+        'Socket.io',
+        'Google Maps API',
+      ],
       image: talkmate,
-      github: "https://github.com/Alessandro01-dev/capstone_project",
-      demo: "https://talkmate-flame.vercel.app"
+      github: 'https://github.com/Alessandro01-dev/capstone_project',
+      demo: 'https://talkmate-flame.vercel.app',
     },
     {
-      tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "OAuth 2.0", "Cloudinary", "Passport.js"],
+      tech: [
+        'Next.js',
+        'React',
+        'TypeScript',
+        'MongoDB',
+        'Auth.js',
+        'Cloudinary',
+      ],
       image: blog,
-      github: "https://github.com/Alessandro01-dev/thread_blog",
-      demo: "https://threadblog.vercel.app",
-    }
-  ];
+      github: 'https://github.com/Alessandro01-dev/thread_blog',
+      demo: 'https://threadblog.vercel.app',
+    },
+  ]
 
   const projects = content.projects.list.map((item, index) => ({
     ...item,
-    ...technicalData[index]
-  }));
+    ...technicalData[index],
+  }))
 
   return (
     <section id="projects" className="py-5">
-      <h2 className={`${classes['section-title']} text-center mb-5 fw-bold`}>{content.projects.sectionTitle}</h2>
+      <h2 className={`${classes['section-title']} text-center mb-5 fw-bold`}>
+        {content.projects.sectionTitle}
+      </h2>
       <div className={classes['title-divider']}>
         <div className={classes['line']}></div>
         <div className={classes['dot']}></div>
@@ -49,7 +66,9 @@ const Projects = () => {
             className={`mb-5 align-items-center ${index % 2 !== 0 ? 'flex-md-row-reverse' : ''}`}
           >
             <Col md={6} className="mb-4 mb-md-0">
-              <div className={`${classes['project-card-thumbnail-container']} overflow-hidden rounded-4 border border-secondary`}>
+              <div
+                className={`${classes['project-card-thumbnail-container']} overflow-hidden rounded-4 border border-secondary`}
+              >
                 <img
                   src={project.image}
                   alt={project.title}
@@ -70,12 +89,8 @@ const Projects = () => {
                   </Badge>
                 ))}
               </div>
-              <p className="text-secondary mb-4">
-                {project.description}
-              </p>
-              <div
-                className='d-flex align-items-center gap-3'
-              >
+              <p className="text-secondary mb-4">{project.description}</p>
+              <div className="d-flex align-items-center gap-3">
                 {project.github && (
                   <Button
                     variant="outline-light"
@@ -92,7 +107,10 @@ const Projects = () => {
                     target="_blank"
                     className={`${classes['view-project-btn']} d-inline-flex align-items-center gap-1`}
                   >
-                    {content.projects.viewProject} <sup><ExternalLinkIcon className="align-top" /></sup>
+                    {content.projects.viewProject}{' '}
+                    <sup>
+                      <ExternalLinkIcon className="align-top" />
+                    </sup>
                   </a>
                 ) : (
                   <span className="text-info small fst-italic">
@@ -105,7 +123,7 @@ const Projects = () => {
         ))}
       </Container>
     </section>
-  );
-};
+  )
+}
 
-export default Projects;
+export default Projects
