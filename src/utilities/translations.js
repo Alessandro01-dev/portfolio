@@ -19,9 +19,9 @@ export const translations = {
       text2:
         'I genuinely enjoy exploring these ever-evolving technologies. I stay curious by testing new frameworks, libraries, and languages, constantly looking for more efficient tools and cleaner architectural patterns to elevate the overall quality and security of my work.',
       downloadLabel: 'Download CV',
-      cvEnBtn: 'English Version',
-      cvItBtn: 'Italian Version',
-      cvDeBtn: 'German Version',
+      cvEnBtn: 'English',
+      cvItBtn: 'Italian',
+      cvDeBtn: 'German',
     },
     services: {
       webDev: {
@@ -111,9 +111,9 @@ export const translations = {
       text2:
         'Amo esplorare queste tecnologie in continua evoluzione. Alimento la mia curiosità testando nuovi framework, librerie e linguaggi, cercando costantemente soluzioni più efficienti e pattern architetturali più puliti per elevare la qualità e la sicurezza complessiva del mio lavoro.',
       downloadLabel: 'Scarica il CV',
-      cvEnBtn: 'Versione Inglese',
-      cvItBtn: 'Versione Italiana',
-      cvDeBtn: 'Versione Tedesca',
+      cvEnBtn: 'Inglese',
+      cvItBtn: 'Italiano',
+      cvDeBtn: 'Tedesco',
     },
     services: {
       webDev: {
@@ -203,9 +203,9 @@ export const translations = {
       text2:
         'Ich habe eine echte Leidenschaft für die Erkundung dieser sich ständig weiterentwickelnden Technologien. Ich bleibe neugierig, indem ich neue Frameworks, Bibliotheken und Sprachen teste, und suche ständig nach effizienteren Tools und saubereren Architekturmustern, um die Gesamtqualität und Sicherheit meiner Arbeit zu optimieren.',
       downloadLabel: 'Lebenslauf herunterladen',
-      cvEnBtn: 'Englische Version',
-      cvItBtn: 'Italienische Version',
-      cvDeBtn: 'Deutsche Version',
+      cvEnBtn: 'Englisch',
+      cvItBtn: 'Italienisch',
+      cvDeBtn: 'Deutsch',
     },
     services: {
       webDev: {
