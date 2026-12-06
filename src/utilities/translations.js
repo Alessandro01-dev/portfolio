@@ -18,10 +18,7 @@ export const translations = {
         'I specialize in transforming complex requirements into secure and efficient digital products. I combine a strong command of the Java / Spring Boot ecosystem and the MERN stack (MongoDB, Express, React, Node.js) with advanced skills in systems management, Docker containerization, and DevOps / CI/CD practices.',
       text2:
         'I genuinely enjoy exploring these ever-evolving technologies. I stay curious by testing new frameworks, libraries, and languages, constantly looking for more efficient tools and cleaner architectural patterns to elevate the overall quality and security of my work.',
-      downloadLabel: 'Download CV',
-      cvEnBtn: 'English',
-      cvItBtn: 'Italian',
-      cvDeBtn: 'German',
+      downloadCvBtn: 'Download CV',
     },
     services: {
       webDev: {
@@ -110,10 +107,7 @@ export const translations = {
         "Mi specializzo nel trasformare requisiti complessi in soluzioni digitali sicure ed efficienti. Unisco una solida padronanza dell'ecosistema Java / Spring Boot e dello stack MERN (MongoDB, Express, React, Node.js) a competenze avanzate nella gestione sistemistica, containerizzazione con Docker e pratiche DevOps / CI/CD.",
       text2:
         'Amo esplorare queste tecnologie in continua evoluzione. Alimento la mia curiosità testando nuovi framework, librerie e linguaggi, cercando costantemente soluzioni più efficienti e pattern architetturali più puliti per elevare la qualità e la sicurezza complessiva del mio lavoro.',
-      downloadLabel: 'Scarica il CV',
-      cvEnBtn: 'Inglese',
-      cvItBtn: 'Italiano',
-      cvDeBtn: 'Tedesco',
+      downloadCvBtn: 'Scarica il CV',
     },
     services: {
       webDev: {
@@ -202,10 +196,7 @@ export const translations = {
         'Ich bin darauf spezialisiert, komplexe Anforderungen in sichere und effiziente digitale Produkte zu verwandeln. Ich verbinde fundierte Kenntnisse des Java / Spring Boot-Ökosystems und des MERN-Stacks (MongoDB, Express, React, Node.js) mit fortgeschrittenen Kompetenzen in Systemverwaltung, Docker-Containerisierung und DevOps / CI/CD-Praktiken.',
       text2:
         'Ich habe eine echte Leidenschaft für die Erkundung dieser sich ständig weiterentwickelnden Technologien. Ich bleibe neugierig, indem ich neue Frameworks, Bibliotheken und Sprachen teste, und suche ständig nach effizienteren Tools und saubereren Architekturmustern, um die Gesamtqualität und Sicherheit meiner Arbeit zu optimieren.',
-      downloadLabel: 'Lebenslauf herunterladen',
-      cvEnBtn: 'Englisch',
-      cvItBtn: 'Italienisch',
-      cvDeBtn: 'Deutsch',
+      downloadCvBtn: 'Lebenslauf herunterladen',
     },
     services: {
       webDev: {
