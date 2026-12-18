@@ -57,7 +57,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            'A publishing platform built as a single full-stack Next.js application with TypeScript and MongoDB. Users can sign up, publish articles with a rich-text editor and cover images uploaded securely to Cloudinary, and discuss them through rated comments. Articles are rendered on the server with Server Components, and an end-to-end Playwright suite covers the main flows.',
+            'A publishing platform built as a single full-stack Next.js application with TypeScript and MongoDB. Readers can search articles by title and category and discuss them through rated comments, while users who sign in with email, GitHub or Google can write, edit and manage their own articles and profile. Covered by end-to-end Playwright tests.',
           progressMessage: '',
         },
       ],
@@ -146,7 +146,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            "Una piattaforma di publishing costruita come un'unica applicazione full stack in Next.js, con TypeScript e MongoDB. Gli utenti possono registrarsi, pubblicare articoli con un editor rich-text e immagini di copertina caricate in modo sicuro su Cloudinary, e discuterne tramite commenti con valutazione. Gli articoli sono renderizzati sul server con i Server Components e una suite Playwright end-to-end copre i flussi principali.",
+            "Una piattaforma di publishing costruita come un'unica applicazione full stack in Next.js, con TypeScript e MongoDB. I lettori cercano gli articoli per titolo e categoria e li discutono con commenti a valutazione, mentre gli utenti che accedono con email, GitHub o Google scrivono, modificano e gestiscono i propri articoli e il proprio profilo. Testata con Playwright end-to-end.",
           progressMessage: '',
         },
       ],
@@ -235,7 +235,7 @@ export const translations = {
         {
           title: 'Thread Blog',
           description:
-            'Eine Publishing-Plattform als einzelne Full-Stack-Anwendung mit Next.js, TypeScript und MongoDB. Nutzer können sich registrieren, Artikel mit einem Rich-Text-Editor und sicher bei Cloudinary hochgeladenen Titelbildern veröffentlichen und über bewertete Kommentare diskutieren. Die Artikel werden serverseitig mit Server Components gerendert, und eine Playwright-End-to-End-Suite deckt die wichtigsten Abläufe ab.',
+            'Eine Publishing-Plattform als einzelne Full-Stack-Anwendung mit Next.js, TypeScript und MongoDB. Leser durchsuchen Artikel nach Titel und Kategorie und diskutieren über bewertete Kommentare; Nutzer, die sich mit E-Mail, GitHub oder Google anmelden, schreiben, bearbeiten und verwalten ihre eigenen Artikel und ihr Profil. Mit Playwright-End-to-End-Tests abgedeckt.',
           progressMessage: '',
         },
       ],

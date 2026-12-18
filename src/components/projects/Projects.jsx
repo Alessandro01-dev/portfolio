@@ -37,6 +37,7 @@ const Projects = () => {
         'TypeScript',
         'MongoDB',
         'Auth.js',
+        'OAuth 2.0',
         'Cloudinary',
       ],
       image: blog,
